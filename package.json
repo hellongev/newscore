@@ -1,0 +1,9 @@
+{
+  "name": "newscore",
+  "version": "1.0.0",
+  "description": "AI News Aggregation Platform",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
